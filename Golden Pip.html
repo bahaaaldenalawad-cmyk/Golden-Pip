@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<!-- saved from url=(0030)https://goldenpip.netlify.app/ -->
+<html lang="ar" dir="rtl"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><style>body {transition: opacity ease-in 0.2s; } 
+body[unresolved] {opacity: 0; display: block; overflow: hidden; position: relative; } 
+</style>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golden Pip | تداول بثقة مع XS</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="./Golden Pip_files/saved_resource"></script>
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="./Golden Pip_files/all.min.css">
+    
+    <!-- Google Fonts (Cairo for Arabic) -->
+    <link href="./Golden Pip_files/css2" rel="stylesheet">
+    
+    <!-- Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            DEFAULT: '#D4AF37',
+                            light: '#F3E5AB',
+                            dark: '#AA8C2C',
+                        },
+                        xsGreen: {
+                            DEFAULT: '#20A879',
+                            dark: '#167a57',
+                        },
+                        brandBlack: '#0B0B0B',
+                        brandGray: '#1A1A1A'
+                    },
+                    fontFamily: {
+                        sans: ['Cairo', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS for Animations and Overrides -->
+    <style>
+        body {
+            background-color: #0B0B0B;
+            color: #ffffff;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+        
+        .gold-gradient {
+            background: linear-gradient(135deg, #D4AF37 0%, #AA8C2C 100%);
+        }
+        
+        .gold-text-gradient {
+            background: linear-gradient(135deg, #F3E5AB 0%, #D4AF37 50%, #AA8C2C 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .glow-effect {
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.2);
+            transition: box-shadow 0.3s ease;
+        }
+        
+        .glow-effect:hover {
+            box-shadow: 0 0 30px rgba(212, 175, 55, 0.5);
+        }
+
+        .green-glow {
+            box-shadow: 0 0 20px rgba(32, 168, 121, 0.3);
+            transition: box-shadow 0.3s ease;
+        }
+        
+        .green-glow:hover {
+            box-shadow: 0 0 30px rgba(32, 168, 121, 0.6);
+        }
+
+        /* Active Tab Styling */
+        .tab-active {
+            background-color: #D4AF37 !important;
+            color: #0B0B0B !important;
+            border-color: #D4AF37 !important;
+            font-weight: bold;
+        }
+
+        /* Fade In Animation */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:Cairo, sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.inset-0{inset:0px}.bottom-0{bottom:0px}.left-0{left:0px}.left-4{left:1rem}.right-0{right:0px}.top-0{top:0px}.top-4{top:1rem}.z-10{z-index:10}.z-50{z-index:50}.z-\[100\]{z-index:100}.mx-4{margin-left:1rem;margin-right:1rem}.mx-auto{margin-left:auto;margin-right:auto}.-mb-48{margin-bottom:-12rem}.-ml-48{margin-left:-12rem}.-mr-48{margin-right:-12rem}.-mt-48{margin-top:-12rem}.mb-1{margin-bottom:0.25rem}.mb-10{margin-bottom:2.5rem}.mb-12{margin-bottom:3rem}.mb-2{margin-bottom:0.5rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.mt-2{margin-top:0.5rem}.mt-4{margin-top:1rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-12{height:3rem}.h-16{height:4rem}.h-24{height:6rem}.h-96{height:24rem}.h-\[500px\]{height:500px}.h-full{height:100%}.max-h-full{max-height:100%}.w-10{width:2.5rem}.w-16{width:4rem}.w-96{width:24rem}.w-auto{width:auto}.w-full{width:100%}.max-w-3xl{max-width:48rem}.max-w-4xl{max-width:56rem}.max-w-7xl{max-width:80rem}.max-w-md{max-width:28rem}.scale-95{--tw-scale-x:.95;--tw-scale-y:.95;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-12{gap:3rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.rounded-bl-3xl{border-bottom-left-radius:1.5rem}.rounded-tr-3xl{border-top-right-radius:1.5rem}.border{border-width:1px}.border-0{border-width:0px}.border-2{border-width:2px}.border-y{border-top-width:1px;border-bottom-width:1px}.border-b{border-bottom-width:1px}.border-b-2{border-bottom-width:2px}.border-l-2{border-left-width:2px}.border-r-2{border-right-width:2px}.border-t{border-top-width:1px}.border-t-2{border-top-width:2px}.border-gold{--tw-border-opacity:1;border-color:rgb(212 175 55 / var(--tw-border-opacity, 1))}.border-gold\/10{border-color:rgb(212 175 55 / 0.1)}.border-gold\/20{border-color:rgb(212 175 55 / 0.2)}.border-gold\/30{border-color:rgb(212 175 55 / 0.3)}.border-gold\/40{border-color:rgb(212 175 55 / 0.4)}.border-gold\/50{border-color:rgb(212 175 55 / 0.5)}.border-gray-700{--tw-border-opacity:1;border-color:rgb(55 65 81 / var(--tw-border-opacity, 1))}.border-gray-800{--tw-border-opacity:1;border-color:rgb(31 41 55 / var(--tw-border-opacity, 1))}.border-white\/10{border-color:rgb(255 255 255 / 0.1)}.border-xsGreen{--tw-border-opacity:1;border-color:rgb(32 168 121 / var(--tw-border-opacity, 1))}.border-xsGreen\/30{border-color:rgb(32 168 121 / 0.3)}.border-xsGreen\/50{border-color:rgb(32 168 121 / 0.5)}.bg-black{--tw-bg-opacity:1;background-color:rgb(0 0 0 / var(--tw-bg-opacity, 1))}.bg-black\/90{background-color:rgb(0 0 0 / 0.9)}.bg-brandBlack{--tw-bg-opacity:1;background-color:rgb(11 11 11 / var(--tw-bg-opacity, 1))}.bg-brandBlack\/90{background-color:rgb(11 11 11 / 0.9)}.bg-brandGray{--tw-bg-opacity:1;background-color:rgb(26 26 26 / var(--tw-bg-opacity, 1))}.bg-brandGray\/50{background-color:rgb(26 26 26 / 0.5)}.bg-gold\/10{background-color:rgb(212 175 55 / 0.1)}.bg-transparent{background-color:transparent}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/5{background-color:rgb(255 255 255 / 0.05)}.bg-xsGreen{--tw-bg-opacity:1;background-color:rgb(32 168 121 / var(--tw-bg-opacity, 1))}.bg-xsGreen\/10{background-color:rgb(32 168 121 / 0.1)}.bg-\[url\(\'https\:\/\/placehold\.co\/1920x1080\/0B0B0B\/1A1A1A\?text\=Trading\+Background\'\)\]{background-image:url('https://placehold.co/1920x1080/0B0B0B/1A1A1A?text=Trading+Background')}.bg-gradient-to-t{background-image:linear-gradient(to top, var(--tw-gradient-stops))}.from-brandBlack{--tw-gradient-from:#0B0B0B var(--tw-gradient-from-position);--tw-gradient-to:rgb(11 11 11 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-transparent{--tw-gradient-to:rgb(0 0 0 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), transparent var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-brandBlack{--tw-gradient-to:#0B0B0B var(--tw-gradient-to-position)}.bg-cover{background-size:cover}.bg-center{background-position:center}.object-contain{object-fit:contain}.p-1{padding:0.25rem}.p-2{padding:0.5rem}.p-4{padding:1rem}.p-8{padding:2rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-8{padding-left:2rem;padding-right:2rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-20{padding-top:5rem;padding-bottom:5rem}.py-24{padding-top:6rem;padding-bottom:6rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-5{padding-top:1.25rem;padding-bottom:1.25rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pb-2{padding-bottom:0.5rem}.pb-20{padding-bottom:5rem}.pb-6{padding-bottom:1.5rem}.pb-8{padding-bottom:2rem}.pt-16{padding-top:4rem}.pt-2{padding-top:0.5rem}.pt-32{padding-top:8rem}.pt-8{padding-top:2rem}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-5xl{font-size:3rem;line-height:1}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-semibold{font-weight:600}.leading-relaxed{line-height:1.625}.tracking-tight{letter-spacing:-0.025em}.text-black{--tw-text-opacity:1;color:rgb(0 0 0 / var(--tw-text-opacity, 1))}.text-brandBlack{--tw-text-opacity:1;color:rgb(11 11 11 / var(--tw-text-opacity, 1))}.text-gold{--tw-text-opacity:1;color:rgb(212 175 55 / var(--tw-text-opacity, 1))}.text-gold\/50{color:rgb(212 175 55 / 0.5)}.text-gray-300{--tw-text-opacity:1;color:rgb(209 213 219 / var(--tw-text-opacity, 1))}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-xsGreen{--tw-text-opacity:1;color:rgb(32 168 121 / var(--tw-text-opacity, 1))}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.opacity-0{opacity:0}.opacity-10{opacity:0.1}.shadow-\[0_0_20px_rgba\(32\2c 168\2c 121\2c 0\.4\)\]{--tw-shadow:0 0 20px rgba(32,168,121,0.4);--tw-shadow-colored:0 0 20px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.blur-3xl{--tw-blur:blur(64px);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.hover\:scale-105:hover{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:bg-gold\/10:hover{background-color:rgb(212 175 55 / 0.1)}.hover\:bg-gold\/20:hover{background-color:rgb(212 175 55 / 0.2)}.hover\:bg-xsGreen-dark:hover{--tw-bg-opacity:1;background-color:rgb(22 122 87 / var(--tw-bg-opacity, 1))}.hover\:text-gold:hover{--tw-text-opacity:1;color:rgb(212 175 55 / var(--tw-text-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:text-xsGreen:hover{--tw-text-opacity:1;color:rgb(32 168 121 / var(--tw-text-opacity, 1))}.hover\:shadow-\[0_0_15px_rgba\(212\2c 175\2c 55\2c 0\.4\)\]:hover{--tw-shadow:0 0 15px rgba(212,175,55,0.4);--tw-shadow-colored:0 0 15px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.hover\:shadow-\[0_0_30px_rgba\(32\2c 168\2c 121\2c 0\.7\)\]:hover{--tw-shadow:0 0 30px rgba(32,168,121,0.7);--tw-shadow-colored:0 0 30px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.focus\:border-gold:focus{--tw-border-opacity:1;border-color:rgb(212 175 55 / var(--tw-border-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.group:hover .group-hover\:border-gold{--tw-border-opacity:1;border-color:rgb(212 175 55 / var(--tw-border-opacity, 1))}@media (min-width: 640px){.sm\:flex-row{flex-direction:row}.sm\:gap-6{gap:1.5rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}}@media (min-width: 768px){.md\:flex{display:flex}.md\:hidden{display:none}.md\:h-\[600px\]{height:600px}.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.md\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}.md\:items-start{align-items:flex-start}.md\:gap-4{gap:1rem}.md\:text-right{text-align:right}.md\:text-2xl{font-size:1.5rem;line-height:2rem}.md\:text-4xl{font-size:2.25rem;line-height:2.5rem}.md\:text-5xl{font-size:3rem;line-height:1}.md\:text-6xl{font-size:3.75rem;line-height:1}}@media (min-width: 1024px){.lg\:px-8{padding-left:2rem;padding-right:2rem}.lg\:pb-32{padding-bottom:8rem}.lg\:pt-48{padding-top:12rem}}</style></head>
+<body class="antialiased">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-brandBlack/90 backdrop-blur-md border-b border-gold/20 transition-all duration-300 shadow-lg" id="navbar" style="background-color: rgba(11, 11, 11, 0.95);">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-24">
+                
+                <!-- Logos -->
+                <div class="flex items-center gap-4 sm:gap-6">
+                    <!-- Golden Pip Logo -->
+                    <div class="h-16 w-auto rounded-lg overflow-hidden border border-gold/50 glow-effect bg-black flex items-center justify-center p-1 cursor-pointer">
+                        <img src="./Golden Pip_files/D4AF37" alt="Golden Pip Logo" class="max-h-full object-contain" onerror="this.src=&#39;https://placehold.co/100x100/0B0B0B/D4AF37?text=GP&#39;">
+                    </div>
+                    
+                    <i class="fa-solid fa-xmark text-gold/50 text-xl"></i>
+                    
+                    <!-- XS Logo -->
+                    <div class="h-12 w-auto bg-white rounded-lg p-2 flex items-center justify-center border border-xsGreen/50 cursor-pointer">
+                        <img src="./Golden Pip_files/20A879" alt="XS Broker Logo" class="max-h-full object-contain" onerror="this.src=&#39;https://placehold.co/100x50/ffffff/20A879?text=XS&#39;">
+                    </div>
+                </div>
+
+                <!-- Desktop Menu & CTA -->
+                <div class="hidden md:flex items-center gap-6">
+                    <a href="https://goldenpip.netlify.app/#charts" class="text-gray-300 hover:text-gold transition-colors font-semibold">الأسواق المباشرة</a>
+                    <a href="https://goldenpip.netlify.app/#register" class="text-gray-300 hover:text-gold transition-colors font-semibold">افتح حساب</a>
+                    <a href="https://goldenpip.netlify.app/#contact" class="text-gray-300 hover:text-gold transition-colors font-semibold">تواصل معنا</a>
+                    <a href="https://my.xs.com/ar/links/go/2571" target="_blank" class="bg-xsGreen hover:bg-xsGreen-dark text-white px-6 py-2.5 rounded-full font-bold transition-all green-glow flex items-center gap-2">
+                        <span>سجل الآن</span>
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gold text-2xl focus:outline-none">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-brandGray border-b border-gold/20 absolute w-full">
+            <div class="px-4 pt-2 pb-6 space-y-3">
+                <a href="https://goldenpip.netlify.app/#charts" class="block text-gray-300 hover:text-gold font-semibold py-2">الأسواق المباشرة</a>
+                <a href="https://goldenpip.netlify.app/#register" class="block text-gray-300 hover:text-gold font-semibold py-2">افتح حساب</a>
+                <a href="https://goldenpip.netlify.app/#contact" class="block text-gray-300 hover:text-gold font-semibold py-2">تواصل معنا</a>
+                <a href="https://my.xs.com/ar/links/go/2571" target="_blank" class="block text-center bg-xsGreen text-white px-6 py-3 rounded-lg font-bold mt-4">سجل الآن مع XS</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+        <!-- Background Elements -->
+        <div class="absolute top-0 right-0 -mr-48 -mt-48 w-96 h-96 rounded-full bg-gold/10 blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 -ml-48 -mb-48 w-96 h-96 rounded-full bg-xsGreen/10 blur-3xl"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center animate-fade-in">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-6 tracking-tight">
+                تداول بثقة واحترافية مع <br>
+                <span class="gold-text-gradient mt-2 inline-block">Golden Pip</span>
+            </h1>
+            <p class="text-lg md:text-2xl text-gray-400 mb-10 max-w-3xl mx-auto leading-relaxed">
+                شريكك الاستراتيجي في أسواق المال بالتعاون مع وسيط التداول العالمي الأقوى <span class="text-xsGreen font-bold">XS</span>. استمتع بسبريد صفري وتنفيذ فائق السرعة.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="https://my.xs.com/ar/links/go/2571" target="_blank" class="gold-gradient text-brandBlack px-8 py-4 rounded-full font-bold text-lg hover:scale-105 transition-transform duration-300 glow-effect flex items-center justify-center gap-3">
+                    <i class="fa-solid fa-user-plus"></i>
+                    افتح حسابك الحقيقي
+                </a>
+                <a href="https://goldenpip.netlify.app/#charts" class="bg-transparent border-2 border-gold text-gold px-8 py-4 rounded-full font-bold text-lg hover:bg-gold/10 transition-colors duration-300 flex items-center justify-center gap-3">
+                    <i class="fa-solid fa-chart-line"></i>
+                    استكشف الأسواق
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Charts Section (Top Section as requested) -->
+    <section id="charts" class="py-20 bg-brandGray relative border-y border-gold/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 animate-fade-in" style="animation-delay: 0.2s;">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">الأسواق المباشرة <span class="text-gold">Live Charts</span></h2>
+                <p class="text-gray-400">تابع حركة السعر لحظة بلحظة للأسواق العالمية</p>
+            </div>
+
+            <!-- Chart Tabs -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4 mb-8">
+                <button onclick="changeChart(&#39;XAUUSD&#39;, this)" class="chart-tab tab-active bg-brandBlack border border-gold/30 text-gold py-3 px-4 rounded-xl font-bold transition-all hover:bg-gold/20 flex flex-col items-center justify-center gap-2">
+                    <span class="text-xl">🟡</span>
+                    الذهب (XAU/USD)
+                </button>
+                <button onclick="changeChart(&#39;USOIL&#39;, this)" class="chart-tab bg-brandBlack border border-gold/30 text-gray-300 py-3 px-4 rounded-xl font-bold transition-all hover:bg-gold/20 flex flex-col items-center justify-center gap-2">
+                    <span class="text-xl">🛢️</span>
+                    النفط (WTI)
+                </button>
+                <button onclick="changeChart(&#39;BTCUSD&#39;, this)" class="chart-tab bg-brandBlack border border-gold/30 text-gray-300 py-3 px-4 rounded-xl font-bold transition-all hover:bg-gold/20 flex flex-col items-center justify-center gap-2">
+                    <span class="text-xl">₿</span>
+                    البيتكوين (BTC)
+                </button>
+                <button onclick="changeChart(&#39;EURUSD&#39;, this)" class="chart-tab bg-brandBlack border border-gold/30 text-gray-300 py-3 px-4 rounded-xl font-bold transition-all hover:bg-gold/20 flex flex-col items-center justify-center gap-2">
+                    <span class="text-xl">💶</span>
+                    اليورو/دولار (EUR)
+                </button>
+            </div>
+
+            <!-- TradingView Chart Container -->
+            <div class="w-full h-[500px] md:h-[600px] bg-brandBlack rounded-2xl border border-gold/30 overflow-hidden glow-effect relative">
+                <!-- Loading indicator -->
+                <div id="chart-loader" class="absolute inset-0 flex items-center justify-center bg-brandBlack z-10" style="display: none;">
+                    <i class="fa-solid fa-circle-notch fa-spin text-4xl text-gold"></i>
+                </div>
+                <!-- Iframe -->
+                <iframe id="tv-iframe" src="./Golden Pip_files/saved_resource.html" class="w-full h-full border-0" allowtransparency="true" scrolling="no" onload="document.getElementById(&#39;chart-loader&#39;).style.display=&#39;none&#39;">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Section -->
+    <section id="register" class="py-24 relative overflow-hidden">
+        <div class="absolute inset-0 bg-[url(&#39;https://placehold.co/1920x1080/0B0B0B/1A1A1A?text=Trading+Background&#39;)] bg-cover bg-center opacity-10"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-brandBlack via-transparent to-brandBlack"></div>
+        
+        <div class="max-w-4xl mx-auto px-4 relative z-10 text-center">
+            <div class="inline-flex items-center justify-center p-4 bg-white/5 rounded-2xl backdrop-blur-sm border border-white/10 mb-8">
+                <img src="./Golden Pip_files/D4AF37(1)" alt="Golden Pip" class="h-12 rounded" onerror="this.src=&#39;https://placehold.co/50x50/0B0B0B/D4AF37?text=GP&#39;">
+                <span class="mx-4 text-2xl text-gray-500">×</span>
+                <img src="./Golden Pip_files/20A879(1)" alt="XS" class="h-10 bg-white p-1 rounded" onerror="this.src=&#39;https://placehold.co/80x40/ffffff/20A879?text=XS&#39;">
+            </div>
+            
+            <h2 class="text-4xl md:text-5xl font-bold mb-6">ابدأ رحلة نجاحك الآن</h2>
+            <p class="text-xl text-gray-300 mb-10 leading-relaxed">
+                انضم إلى مجتمع <span class="text-gold font-bold">Golden Pip</span> وافتح حسابك عبر وسيطنا المعتمد <span class="text-xsGreen font-bold">XS</span> للحصول على أفضل شروط التداول، دعم فني متواصل، وتوصيات حصرية.
+            </p>
+            
+            <div class="p-8 border border-xsGreen/30 rounded-3xl bg-brandGray/50 backdrop-blur-md green-glow relative">
+                <!-- Decorative Corner -->
+                <div class="absolute top-0 right-0 w-16 h-16 border-t-2 border-r-2 border-xsGreen rounded-tr-3xl"></div>
+                <div class="absolute bottom-0 left-0 w-16 h-16 border-b-2 border-l-2 border-xsGreen rounded-bl-3xl"></div>
+
+                <h3 class="text-2xl font-bold text-white mb-6">رابط التسجيل المباشر</h3>
+                <a href="https://my.xs.com/ar/links/go/2571" target="_blank" class="block w-full bg-xsGreen hover:bg-xsGreen-dark text-white text-2xl py-5 rounded-xl font-bold transition-all shadow-[0_0_20px_rgba(32,168,121,0.4)] hover:shadow-[0_0_30px_rgba(32,168,121,0.7)] flex items-center justify-center gap-3">
+                    تسجيل حساب حقيقي
+                    <i class="fa-solid fa-arrow-up-right-from-square text-lg"></i>
+                </a>
+                <p class="mt-4 text-sm text-gray-400">انقر على الزر أعلاه للانتقال بأمان إلى منصة XS الرسمية</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section (Contact & Admin) -->
+    <footer id="contact" class="bg-brandGray border-t border-gold/20 pt-16 pb-8 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12 text-center md:text-right">
+                
+                <!-- Brand Info -->
+                <div class="flex flex-col items-center md:items-start">
+                    <div class="flex items-center gap-3 mb-4">
+                        <img src="./Golden Pip_files/D4AF37(2)" alt="Golden Pip" class="h-10 rounded" onerror="this.src=&#39;https://placehold.co/40x40/0B0B0B/D4AF37?text=GP&#39;">
+                        <span class="text-2xl font-bold gold-text-gradient">Golden Pip</span>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                        نحن نسعى لتقديم أفضل بيئة تداول لعملائنا بالشراكة مع وسطاء عالميين موثوقين لضمان أمان أموالك وسرعة تنفيذ صفقاتك.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="flex flex-col items-center md:items-start">
+                    <h4 class="text-lg font-bold text-white mb-4 border-b border-gold/30 pb-2 inline-block">روابط سريعة</h4>
+                    <ul class="space-y-2">
+                        <li><a href="https://goldenpip.netlify.app/#charts" class="text-gray-400 hover:text-gold transition-colors">الأسواق المباشرة</a></li>
+                        <li><a href="https://my.xs.com/ar/links/go/2571" target="_blank" class="text-gray-400 hover:text-xsGreen transition-colors">افتح حساب مع XS</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="flex flex-col items-center md:items-start">
+                    <h4 class="text-lg font-bold text-white mb-4 border-b border-gold/30 pb-2 inline-block">تواصل معنا</h4>
+                    <div class="space-y-4">
+                        <a href="mailto:goldenpip64@gmail.com" class="flex items-center gap-3 text-gray-300 hover:text-gold transition-colors group">
+                            <div class="w-10 h-10 rounded-full bg-brandBlack flex items-center justify-center border border-gray-700 group-hover:border-gold transition-colors">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <span class="dir-ltr">goldenpip64@gmail.com</span>
+                        </a>
+                        <a href="https://www.instagram.com/6golden_pip9/" target="_blank" class="flex items-center gap-3 text-gray-300 hover:text-gold transition-colors group">
+                            <div class="w-10 h-10 rounded-full bg-brandBlack flex items-center justify-center border border-gray-700 group-hover:border-gold transition-colors">
+                                <i class="fa-brands fa-instagram text-xl"></i>
+                            </div>
+                            <span class="dir-ltr">@6golden_pip9</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Footer bar -->
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-gray-500 text-sm">
+                    © 2026 Golden Pip. جميع الحقوق محفوظة. تحذير المخاطر: تداول الفوركس والعقود مقابل الفروقات يحمل درجة عالية من المخاطر.
+                </p>
+                <button onclick="openAdminModal()" class="text-xs text-gray-600 hover:text-gold flex items-center gap-1 transition-colors">
+                    <i class="fa-solid fa-lock"></i>
+                    دخول الإدارة (Admin)
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Admin Login Modal -->
+    <div id="adminModal" class="fixed inset-0 z-[100] bg-black/90 backdrop-blur-sm hidden flex items-center justify-center p-4 opacity-0 transition-opacity duration-300">
+        <div class="bg-brandGray border border-gold/40 rounded-2xl w-full max-w-md p-8 relative transform scale-95 transition-transform duration-300" id="adminModalContent">
+            <button onclick="closeAdminModal()" class="absolute top-4 left-4 text-gray-400 hover:text-white">
+                <i class="fa-solid fa-xmark text-xl"></i>
+            </button>
+            
+            <div class="text-center mb-8">
+                <div class="w-16 h-16 rounded-full bg-black border border-gold flex items-center justify-center mx-auto mb-4">
+                    <i class="fa-solid fa-shield-halved text-2xl text-gold"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-white">لوحة تحكم المسؤول</h3>
+                <p class="text-gray-400 text-sm mt-2">يرجى إدخال بيانات الاعتماد الخاصة بـ Golden Pip</p>
+            </div>
+
+            <form id="adminForm" onsubmit="handleAdminLogin(event)" class="space-y-4">
+                <div>
+                    <label class="block text-sm text-gray-400 mb-1">اسم المستخدم أو البريد (Admin)</label>
+                    <input type="text" value="admin" class="w-full bg-black border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-gold transition-colors" required="">
+                </div>
+                <div>
+                    <label class="block text-sm text-gray-400 mb-1">كلمة المرور</label>
+                    <input type="password" placeholder="••••••••" class="w-full bg-black border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-gold transition-colors" required="">
+                </div>
+                <button type="submit" class="w-full gold-gradient text-black font-bold py-3 rounded-lg hover:shadow-[0_0_15px_rgba(212,175,55,0.4)] transition-all mt-4">
+                    تسجيل الدخول
+                </button>
+            </form>
+
+            <!-- Success State (Hidden initially) -->
+            <div id="adminSuccess" class="hidden text-center py-8">
+                <i class="fa-solid fa-circle-check text-5xl text-xsGreen mb-4"></i>
+                <h4 class="text-xl font-bold text-white mb-2">مرحباً بك أيها المدير!</h4>
+                <p class="text-gray-400 text-sm mb-6">تم تسجيل الدخول بنجاح. (هذه واجهة محاكاة لطلبك لتكون الأدمن).</p>
+                <button onclick="closeAdminModal()" class="w-full border border-gold text-gold font-bold py-2 rounded-lg hover:bg-gold/10">
+                    إغلاق
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        // --- Navbar Scroll Effect ---
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 20) {
+                nav.classList.add('shadow-lg');
+                nav.style.backgroundColor = 'rgba(11, 11, 11, 0.95)';
+            } else {
+                nav.classList.remove('shadow-lg');
+                nav.style.backgroundColor = 'rgba(11, 11, 11, 0.9)';
+            }
+        });
+
+        // --- Mobile Menu Toggle ---
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // --- Chart Switching Logic ---
+        // Map symbols to TradingView formats
+        const chartSymbols = {
+            'XAUUSD': 'OANDA:XAUUSD',
+            'USOIL': 'TVC:USOIL',
+            'BTCUSD': 'BINANCE:BTCUSDT',
+            'EURUSD': 'OANDA:EURUSD'
+        };
+
+        function changeChart(assetCode, buttonElement) {
+            // Update Active Button Style
+            const tabs = document.querySelectorAll('.chart-tab');
+            tabs.forEach(tab => {
+                tab.classList.remove('tab-active');
+                tab.classList.remove('text-black');
+                tab.classList.add('text-gray-300');
+            });
+            
+            buttonElement.classList.add('tab-active');
+            buttonElement.classList.remove('text-gray-300');
+            buttonElement.classList.add('text-black');
+
+            // Show Loader
+            document.getElementById('chart-loader').style.display = 'flex';
+
+            // Generate new iframe URL
+            const symbol = chartSymbols[assetCode];
+            const baseUrl = "https://s.tradingview.com/widgetembed/?frameElementId=tradingview_1&interval=D&symboledit=1&saveimage=1&toolbarbg=f1f3f6&studies=%5B%5D&theme=dark&style=1&timezone=Etc%2FUTC&studies_overrides=%7B%7D&overrides=%7B%7D&enabled_features=%5B%5D&disabled_features=%5B%5D&locale=ar&symbol=";
+            
+            const iframe = document.getElementById('tv-iframe');
+            iframe.src = baseUrl + encodeURIComponent(symbol);
+        }
+
+        // --- Admin Modal Logic ---
+        const modal = document.getElementById('adminModal');
+        const modalContent = document.getElementById('adminModalContent');
+        const adminForm = document.getElementById('adminForm');
+        const adminSuccess = document.getElementById('adminSuccess');
+
+        function openAdminModal() {
+            modal.classList.remove('hidden');
+            // Small delay for transition to work
+            setTimeout(() => {
+                modal.classList.remove('opacity-0');
+                modalContent.classList.remove('scale-95');
+            }, 10);
+            
+            // Reset form state
+            adminForm.style.display = 'block';
+            adminSuccess.classList.add('hidden');
+            adminForm.reset();
+        }
+
+        function closeAdminModal() {
+            modal.classList.add('opacity-0');
+            modalContent.classList.add('scale-95');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+            }, 300);
+        }
+
+        function handleAdminLogin(e) {
+            e.preventDefault();
+            // Simulate backend authentication
+            const btn = adminForm.querySelector('button[type="submit"]');
+            const originalText = btn.innerHTML;
+            btn.innerHTML = '<i class="fa-solid fa-circle-notch fa-spin"></i> جاري التحقق...';
+            
+            setTimeout(() => {
+                adminForm.style.display = 'none';
+                adminSuccess.classList.remove('hidden');
+                btn.innerHTML = originalText;
+            }, 1500);
+        }
+
+        // Close modal when clicking outside
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                closeAdminModal();
+            }
+        });
+    </script>
+
+<iframe frameborder="0" scrolling="no" style="background-color: transparent; border: 0px; display: none;" src="./Golden Pip_files/saved_resource(1).html"></iframe><div id="GOOGLE_INPUT_CHEXT_FLAG" input="" input_stat="{&quot;tlang&quot;:true,&quot;tsbc&quot;:true,&quot;pun&quot;:true,&quot;mk&quot;:true,&quot;ss&quot;:true}" style="display: none;"></div><veepn-lock-screen><style>@font-face{font-family:FigtreeVF;src:url(chrome-extension://majdfhpaihoncoakbjgbdhglocklcgno/fonts/FigtreeVF.woff2) format("woff2 supports variations"),url(chrome-extension://majdfhpaihoncoakbjgbdhglocklcgno/fonts/FigtreeVF.woff2) format("woff2-variations");font-weight:100 1000;font-display:swap}</style></veepn-lock-screen></body></html>
